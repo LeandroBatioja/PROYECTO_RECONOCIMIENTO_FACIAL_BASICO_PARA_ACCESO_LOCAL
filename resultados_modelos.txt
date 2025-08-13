@@ -1,0 +1,40 @@
+
+=== reconocimiento_facial ===
+Fecha y hora: 2025-08-10 23:12:42.145845
+Clases detectadas: Administrador, Usuario
+
+=== Reporte de Clasificación ===
+               precision    recall  f1-score   support
+
+Administrador       0.00      0.00      0.00       300
+      Usuario       0.75      1.00      0.86       900
+
+     accuracy                           0.75      1200
+    macro avg       0.38      0.50      0.43      1200
+ weighted avg       0.56      0.75      0.64      1200
+
+=== Matriz de Confusión ===
+[[  0 300]
+ [  0 900]]
+============================================================
+
+=== reconocimiento_personas ===
+Fecha y hora: 2025-08-10 23:13:01.785584
+Clases detectadas: Alejandra, Danna, Jermy
+
+=== Reporte de Clasificación ===
+              precision    recall  f1-score   support
+
+   Alejandra       0.33      1.00      0.50       300
+       Danna       0.00      0.00      0.00       300
+       Jermy       0.00      0.00      0.00       300
+
+    accuracy                           0.33       900
+   macro avg       0.11      0.33      0.17       900
+weighted avg       0.11      0.33      0.17       900
+
+=== Matriz de Confusión ===
+[[300   0   0]
+ [300   0   0]
+ [300   0   0]]
+============================================================
